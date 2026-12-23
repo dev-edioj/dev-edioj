@@ -1,31 +1,51 @@
-# Oi, Eu sou o Edio Junio! 
+# Edio Junio
 
-<br />
-<div>
- <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white "> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  <div/>
+**Analista Fiscal | Automação fiscal com VBA, C# e IA**
 
+Há 9 anos no setor fiscal, desenvolvo soluções para reduzir trabalho manual, cruzar dados e apoiar a conformidade tributária. Uno conhecimento da regra com capacidade de transformá-la em código.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ediojun-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ediojun/)
 
-## Sobre mim:
+## O que eu entrego
 
-<p><strong>Eu sou um desenvolvedor back-end 👨🏾‍💻<br /> 
-Sou completamente apaixonado pelo poder da tecnologia: criar, melhorar e solucionar. <strong/><br />
-<p/>
+- **Apuração de tributos:** ICMS, PIS/Cofins, IRPJ e CSLL
+- **Obrigações acessórias:** EFD ICMS/IPI, EFD Contribuições, EFD-Reinf, DCTF e ECF
+- **Regimes:** Simples Nacional, Lucro Presumido e Lucro Real
+- **Classificação fiscal e dados:** análise de legislação, tratamento e auditoria de bases de produtos
+- **Automação:** rotinas em Excel/VBA e aplicações web com apoio de IA
 
-## Minhas especialidades:
+## Projetos
 
-### Linguagens: <div> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white"> <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white">
+| Projeto | Problema que resolve | Stack | Status |
+|---|---|---|---|
+| **DIRBI AI Assistant** | Análise de PIS/Cofins a partir de SPED e XML para apoiar a DIRBI | Lovable, IA | Em desenvolvimento |
+| **AuditAI** | Auditoria fiscal apoiada por IA | Supabase, PostgreSQL | Em desenvolvimento |
+| **Gestão de Parcelamentos** | Controle de parcelamentos tributários | Supabase, PostgreSQL | Em desenvolvimento |
+| [**DevFreela**](https://github.com/dev-edioj/DevFreela) | API para gestão de projetos freelance (estudo de back-end) | C#, .NET 6, Clean Architecture, CQRS, EF Core | Estudo |
 
-### Banco de Dados:
+## Tecnologias
 
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
- 
-## Tenho noção: <div> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"> <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white">  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
-  
-  <div/>
-  
-## Linguagens mais usadas no meu dia a dia: <div>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-edioj&theme=dark">
-  <div/>
+**Desenvolvimento**
 
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![VBA](https://img.shields.io/badge/Excel%20%2F%20VBA-217346?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3ECF8E)
+
+**Ferramentas fiscais**
+
+Domínio Sistemas, SAAM Auditoria, Econet, IOB, SIEG, MixFiscal e TributaLegal
+
+## Formação
+
+- **Ciências Contábeis**, Estácio de Sá (em andamento, conclusão prevista para 2027)
+- **VBA Extremo**, Eduliv (2025)
+- **Auditoria e Cruzamento no SPED**, NetFiscal (2024)
+- **Fiscal Programador: Excel e VBA**, Leonardo Lucena (2024)
+
+---
+
+Tem um desafio fiscal que pode ser automatizado? [Vamos conversar no LinkedIn](https://www.linkedin.com/in/ediojun/).
